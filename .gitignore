@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.adk/
+.agents/
+
+# SQLite Database
+customer_support.db
+customer_service.db
+*.db
+*.sqlite3
+
+# Node/Angular
+node_modules/
+dist/
+.angular/
+.npm/
+
+# IDE and OS
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
